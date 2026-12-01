@@ -8,3 +8,5 @@ def check_win(board, player):
         [board[i][2 - i] for i in range(3)]
     ]
     return any(all(cell == player for cell in line) for line in lines)
+def check_draw(board):
+    return all(cell != " " for row in board for cell in row)
