@@ -10,3 +10,5 @@ def check_win(board, player):
     return any(all(cell == player for cell in line) for line in lines)
 def check_draw(board):
     return all(cell != " " for row in board for cell in row)
+def restart_game():
+    return [[" " for _ in range(3)] for _ in range(3)]
